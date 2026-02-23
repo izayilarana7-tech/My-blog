@@ -1,0 +1,228 @@
+<html>
+<head>
+  <title>Izayil Arana Blog</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #f0f4ff, #d6e4ff, #b3c7ff); /* soft blue gradient */
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    /* Header banner */
+    .header {
+      background: linear-gradient(to right, #004080, #0066cc); /* deep blue gradient */
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 40px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+    /* Section header bar style */
+    .section-title {
+      background-color: #003366; /* navy bar */
+      color: #fff;
+      padding: 12px 20px;
+      font-size: 22px;
+      font-weight: bold;
+      text-align: left;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .section-title:hover {
+      background-color: #0059b3; /* lighter blue on hover */
+      box-shadow: 0 0 12px #66ccff;
+    }
+
+    table {
+      margin: auto;
+      border: 2px solid #0066cc;
+      background-color: rgba(255,255,255,0.95);
+      width: 100%;
+    }
+
+    table img {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #3399ff;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    table img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #66ccff;
+    }
+
+    .section {
+      background-color: #ffffff;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 10px;
+      max-width: 900px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.2);
+      border-left: 8px solid #3399ff;
+    }
+
+    ul, ol {
+      text-align: left;
+      margin-left: 40px;
+    }
+
+    .highlight {
+      background-color: #0066cc;
+      color: #fff;
+      padding: 12px;
+      border-radius: 6px;
+      text-align: center;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(0,102,204,0.4);
+    }
+
+    .footer {
+      text-align: center;
+      color: #fff;
+      background: #003366;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    /* Flexbox for About Me section */
+    .about-me {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap; /* stacks on small screens */
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    .about-text {
+      flex: 2;
+    }
+
+    .about-photo {
+      flex: 1;
+      text-align: center;
+    }
+
+    .about-photo img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 3px solid #3399ff;
+      box-shadow: 0 0 10px rgba(0,102,204,0.4);
+    }
+
+    /* Fade-in animation */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Banner -->
+  <div class="header">
+    Izayil Arana Blog
+  </div>
+
+  <!-- Photo Gallery -->
+  <section class="section">
+    <div class="section-title">My Photos</div>
+    <table cellpadding="10" cellspacing="0">
+      <tr>
+        <td><img src="lil%20me.JPG" alt="Photo1"></td>
+        <td><img src="2%20lil%20me%20.jpg" alt="Photo2"></td>
+        <td><img src="with%20lil%20bro.JPG" alt="Photo3"></td>
+        <td><img src="with%20dad.jpg" alt="Photo4"></td>
+        <td><img src="Nene%20Carlos%20.jpg" alt="Photo5"></td>
+        <td><img src="the%20fall%20.jpg" alt="Photo6"></td>
+      </tr>
+    </table>
+  </section>
+
+<!-- About Me -->
+  <section class="section about-me">
+    <div class="about-text">
+       <div class="section-title">About Me - Life Goals & Dreams  </div>
+      <h1>Izayil Arana</h1>
+      <p class="highlight"><strong>Hello!</strong> My name is Izayil Arana, and I am from Caye Caulker, Belize. I am currently pursuing my associate degree in Hospitality and Tourism Management in 6th Form. Through my studies, I am developing strong skills in customer service, communication, and hospitality operations. I am passionate about the tourism industry and motivated to build a successful career while continuing to grow professionally and personally.</p>
+      <p><strong>Career goal:</strong> My career goal is to become a professional dive master and build a successful career in the tourism industry.
+</p>
+    </div>
+    <div class="about-photo">
+      <img src="4%20trip%20.jpg" alt="Izayil Arana">
+    </div>
+  </section>
+
+  <!-- Dream Destinations -->
+  <section class="section">
+    <div class="section-title">My Dream Destinations</div>
+    <ul>
+      <li><strong>New York City</strong> - Statue of Liberty</li>
+      <li><strong>Dominican Republic</strong> - Punta Cana</li>
+      <li><strong>Paris</strong> - Eiffel Tower</li>
+      <li><strong>Brazil</strong> - Christ the Redeemer</li>
+    </ul>
+    <h3>My Top 3 Travel Priorities:</h3>
+    <ul>
+      <li>Legacy of Memories</li>
+      <li>Sustainable & Responsible Travel</li>
+      <li>Personal Growth Through Adventure</li>
+    </ul>
+  </section>
+
+  <!-- Friend Section -->
+  <section class="section">
+    <div class="section-title">My Friend</div>
+    <p>Here, I would like to introduce an extraordinary individual whom I deeply admire and cherish as a dear friend.</p>
+    <p><strong>Mark Bainton</strong></p>
+    <img src="bro%20mark%20.jpg" alt="Friend's photo" width="240" height="300" style="border:3px solid #3399ff; border-radius:10px; box-shadow:0 0 10px rgba(0,102,204,0.4);">
+  </section>
+
+  <!-- Life Goals -->
+  <section class="section">
+    <div class="section-title">Life Goals</div>
+    <h3>Short Term Goals:</h3>
+    <ul>
+      <li>Successfully complete my 6th form and earn my associate degree in Hospitality and Tourism Management.</li>
+      <li>Complete advanced scuba diving certifications (Rescue Diver, Divemaster path).</li>
+      <li>Learn basic business management and entrepreneurship skills.</li>
+    </ul>
+
+    <h3>Long Term Goals:</h3>
+    <ul>
+      <li>Become a certified professional dive master.</li>
+      <li>Start my own tourism or diving business in Caye Caulker</li>
+      <li>Become a leader who inspires others to follow their dreams.</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2026 Izayil Arana – Tourism Blog
+  </div>
+
+</body>
+</html>
